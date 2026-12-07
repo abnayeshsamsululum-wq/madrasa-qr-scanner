@@ -1,1 +1,0 @@
-# madrasa-qr-scanner
